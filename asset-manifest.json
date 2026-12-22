@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/shopease/static/css/main.4474b5f4.css",
+    "main.js": "/shopease/static/js/main.2f93d597.js",
+    "index.html": "/shopease/index.html",
+    "main.4474b5f4.css.map": "/shopease/static/css/main.4474b5f4.css.map",
+    "main.2f93d597.js.map": "/shopease/static/js/main.2f93d597.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4474b5f4.css",
+    "static/js/main.2f93d597.js"
+  ]
+}
