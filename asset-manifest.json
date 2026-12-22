@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/shopease/static/css/main.4474b5f4.css",
-    "main.js": "/shopease/static/js/main.2f93d597.js",
+    "main.css": "/shopease/static/css/main.ab1feb38.css",
+    "main.js": "/shopease/static/js/main.1589721b.js",
     "index.html": "/shopease/index.html",
-    "main.4474b5f4.css.map": "/shopease/static/css/main.4474b5f4.css.map",
-    "main.2f93d597.js.map": "/shopease/static/js/main.2f93d597.js.map"
+    "main.ab1feb38.css.map": "/shopease/static/css/main.ab1feb38.css.map",
+    "main.1589721b.js.map": "/shopease/static/js/main.1589721b.js.map"
   },
   "entrypoints": [
-    "static/css/main.4474b5f4.css",
-    "static/js/main.2f93d597.js"
+    "static/css/main.ab1feb38.css",
+    "static/js/main.1589721b.js"
   ]
 }
