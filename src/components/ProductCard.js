@@ -92,6 +92,7 @@ const ProductCard = ({ product }) => {
         </button>
         <button
           onClick={handleWishlist}
+          aria-label={isInWishlist ? 'Remove from wishlist' : 'Add to wishlist'}
           className={`px-4 py-2 rounded-lg transition duration-300 font-semibold ${
             isInWishlist
               ? 'bg-red-600 text-white hover:bg-red-700'

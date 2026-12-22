@@ -19,7 +19,7 @@ function App() {
   }, [dispatch]);
 
   return (
-    <Router>
+    <Router basename={process.env.PUBLIC_URL}>
       <div className="min-h-screen flex flex-col">
         <Header />
         <main className="flex-grow container py-8">

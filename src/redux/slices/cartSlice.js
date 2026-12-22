@@ -1,9 +1,11 @@
 import { createSlice } from '@reduxjs/toolkit';
 
+const savedItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+
 const initialState = {
-  items: JSON.parse(localStorage.getItem('cartItems')) || [],
-  totalQuantity: 0,
-  totalPrice: 0,
+  items: savedItems,
+  totalQuantity: savedItems.reduce((sum, item) => sum + item.quantity, 0),
+  totalPrice: savedItems.reduce((sum, item) => sum + item.price * item.quantity, 0),
 };
 
 const cartSlice = createSlice({

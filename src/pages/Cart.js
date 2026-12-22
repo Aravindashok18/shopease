@@ -2,11 +2,11 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSelector, useDispatch } from 'react-redux';
 import { FiTrash2, FiArrowLeft } from 'react-icons/fi';
-import { removeFromCart, updateQuantity, clearCart } from '../redux/slices/cartSlice';
+import { removeFromCart, updateQuantity } from '../redux/slices/cartSlice';
 
 const Cart = () => {
   const dispatch = useDispatch();
-  const { items, totalPrice, totalQuantity } = useSelector((state) => state.cart);
+  const { items, totalPrice } = useSelector((state) => state.cart);
 
   const handleRemove = (id) => {
     dispatch(removeFromCart(id));
@@ -117,10 +117,10 @@ const Cart = () => {
             <span>Total:</span>
             <span className="text-blue-600">${(totalPrice * 1.1).toFixed(2)}</span>
           </div>
-          <Link to="/checkout" className="btn-primary w-full text-center mb-3">
+          <Link to="/checkout" className="btn-primary block w-full text-center mb-3">
             Proceed to Checkout
           </Link>
-          <Link to="/" className="btn-secondary w-full text-center">
+          <Link to="/" className="btn-secondary block w-full text-center">
             Continue Shopping
           </Link>
         </div>

@@ -34,6 +34,8 @@ const Home = () => {
       products.sort((a, b) => a.price - b.price);
     } else if (sortBy === 'price-high-low') {
       products.sort((a, b) => b.price - a.price);
+    } else if (sortBy === 'newest') {
+      products.sort((a, b) => b.id - a.id);
     } else if (sortBy === 'rating') {
       products.sort(
         (a, b) => (b.rating?.rate || 0) - (a.rating?.rate || 0)

@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { fetchCategories, fetchProductsByCategory } from '../redux/slices/productSlice';
+import { fetchCategories, fetchProducts, fetchProductsByCategory } from '../redux/slices/productSlice';
 import {
   setCategory,
   setSearchQuery,
@@ -24,8 +24,13 @@ const FilterSidebar = () => {
     if (category !== 'all') {
       dispatch(fetchProductsByCategory(category));
     } else {
-      // Fetch all products
+      dispatch(fetchProducts());
     }
+  };
+
+  const handleReset = () => {
+    dispatch(resetFilters());
+    dispatch(fetchProducts());
   };
 
   const handleSortChange = (e) => {
@@ -138,7 +143,7 @@ const FilterSidebar = () => {
 
       {/* Reset */}
       <button
-        onClick={() => dispatch(resetFilters())}
+        onClick={handleReset}
         className="w-full btn-secondary"
       >
         Reset Filters

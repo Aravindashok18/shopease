@@ -2,6 +2,7 @@
   "name": "shopease",
   "version": "1.0.0",
   "description": "Full-featured e-commerce React application with Redux Toolkit and Tailwind CSS",
+  "homepage": "https://aravindashok18.github.io/shopease",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",

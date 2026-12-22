@@ -1,48 +1,48 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import axios from 'axios';
+import sampleProducts from '../../data/products.json';
 
-const API_URL = 'https://fakestoreapi.com';
+const api = axios.create({ baseURL: 'https://fakestoreapi.com', timeout: 6000 });
 
-export const fetchProducts = createAsyncThunk('products/fetchProducts', async () => {
+// Sample catalogue shipped with the app, used when the public API is down or blocks the request.
+const localProducts = sampleProducts.map((product) => ({
+  ...product,
+  image: `${process.env.PUBLIC_URL}${product.image}`,
+}));
+
+const getOrFallback = async (path, fallback) => {
   try {
-    const response = await axios.get(`${API_URL}/products`);
-    return response.data;
-  } catch (error) {
-    throw error.message;
+    const { data } = await api.get(path);
+    return data || fallback;
+  } catch {
+    return fallback;
   }
-});
+};
 
-export const fetchProductById = createAsyncThunk(
-  'products/fetchProductById',
-  async (productId) => {
-    try {
-      const response = await axios.get(`${API_URL}/products/${productId}`);
-      return response.data;
-    } catch (error) {
-      throw error.message;
-    }
-  }
+export const fetchProducts = createAsyncThunk('products/fetchProducts', () =>
+  getOrFallback('/products', localProducts)
 );
 
-export const fetchCategories = createAsyncThunk('products/fetchCategories', async () => {
-  try {
-    const response = await axios.get(`${API_URL}/products/categories`);
-    return response.data;
-  } catch (error) {
-    throw error.message;
-  }
-});
+export const fetchProductById = createAsyncThunk('products/fetchProductById', (productId) =>
+  getOrFallback(
+    `/products/${productId}`,
+    localProducts.find((product) => product.id === Number(productId)) || null
+  )
+);
+
+export const fetchCategories = createAsyncThunk('products/fetchCategories', () =>
+  getOrFallback('/products/categories', [
+    ...new Set(localProducts.map((product) => product.category)),
+  ])
+);
 
 export const fetchProductsByCategory = createAsyncThunk(
   'products/fetchProductsByCategory',
-  async (category) => {
-    try {
-      const response = await axios.get(`${API_URL}/products/category/${category}`);
-      return response.data;
-    } catch (error) {
-      throw error.message;
-    }
-  }
+  (category) =>
+    getOrFallback(
+      `/products/category/${encodeURIComponent(category)}`,
+      localProducts.filter((product) => product.category === category)
+    )
 );
 
 const productSlice = createSlice({

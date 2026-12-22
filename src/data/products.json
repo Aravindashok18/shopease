@@ -1,0 +1,170 @@
+[
+  {
+    "id": 101,
+    "title": "Wireless Headphones",
+    "price": 59.99,
+    "description": "Over-ear Bluetooth headphones with a 30-hour battery and a foldable frame.",
+    "category": "electronics",
+    "image": "/products/101.svg",
+    "rating": {
+      "rate": 4.4,
+      "count": 212
+    }
+  },
+  {
+    "id": 102,
+    "title": "Smart Watch",
+    "price": 129.0,
+    "description": "Tracks steps, sleep and heart rate, and shows phone notifications on the wrist.",
+    "category": "electronics",
+    "image": "/products/102.svg",
+    "rating": {
+      "rate": 4.1,
+      "count": 168
+    }
+  },
+  {
+    "id": 103,
+    "title": "Compact Camera",
+    "price": 349.5,
+    "description": "A pocket camera with 4x optical zoom and image stabilisation.",
+    "category": "electronics",
+    "image": "/products/103.svg",
+    "rating": {
+      "rate": 4.6,
+      "count": 94
+    }
+  },
+  {
+    "id": 104,
+    "title": "Mechanical Keyboard",
+    "price": 89.0,
+    "description": "Hot-swappable switches, white backlight and a detachable USB-C cable.",
+    "category": "electronics",
+    "image": "/products/104.svg",
+    "rating": {
+      "rate": 4.7,
+      "count": 301
+    }
+  },
+  {
+    "id": 105,
+    "title": "Classic Cotton T-Shirt",
+    "price": 18.5,
+    "description": "Mid-weight cotton with a regular fit. Pre-washed so it does not shrink.",
+    "category": "men's clothing",
+    "image": "/products/105.svg",
+    "rating": {
+      "rate": 4.0,
+      "count": 420
+    }
+  },
+  {
+    "id": 106,
+    "title": "Slim Fit Jeans",
+    "price": 44.99,
+    "description": "Stretch denim with a tapered leg and five pockets.",
+    "category": "men's clothing",
+    "image": "/products/106.svg",
+    "rating": {
+      "rate": 3.8,
+      "count": 255
+    }
+  },
+  {
+    "id": 107,
+    "title": "Leather Boots",
+    "price": 119.0,
+    "description": "Water-resistant upper with a cushioned insole and a rubber sole.",
+    "category": "men's clothing",
+    "image": "/products/107.svg",
+    "rating": {
+      "rate": 4.5,
+      "count": 133
+    }
+  },
+  {
+    "id": 108,
+    "title": "Winter Jacket",
+    "price": 98.0,
+    "description": "Insulated jacket with a two-way zip and an inside pocket.",
+    "category": "men's clothing",
+    "image": "/products/108.svg",
+    "rating": {
+      "rate": 4.3,
+      "count": 187
+    }
+  },
+  {
+    "id": 109,
+    "title": "Summer Dress",
+    "price": 52.0,
+    "description": "Light woven fabric with side pockets and adjustable straps.",
+    "category": "women's clothing",
+    "image": "/products/109.svg",
+    "rating": {
+      "rate": 4.6,
+      "count": 276
+    }
+  },
+  {
+    "id": 110,
+    "title": "Everyday Handbag",
+    "price": 74.0,
+    "description": "Fits a 13-inch laptop and has a zipped inner pocket.",
+    "category": "women's clothing",
+    "image": "/products/110.svg",
+    "rating": {
+      "rate": 4.2,
+      "count": 149
+    }
+  },
+  {
+    "id": 111,
+    "title": "Running Shoes",
+    "price": 81.5,
+    "description": "Breathable mesh upper with a foam midsole for daily runs.",
+    "category": "women's clothing",
+    "image": "/products/111.svg",
+    "rating": {
+      "rate": 4.4,
+      "count": 362
+    }
+  },
+  {
+    "id": 112,
+    "title": "Wide-Brim Hat",
+    "price": 26.0,
+    "description": "Packable straw hat with an inner sweatband.",
+    "category": "women's clothing",
+    "image": "/products/112.svg",
+    "rating": {
+      "rate": 3.6,
+      "count": 71
+    }
+  },
+  {
+    "id": 113,
+    "title": "Silver Ring",
+    "price": 39.0,
+    "description": "Sterling silver band with a single round stone.",
+    "category": "jewelery",
+    "image": "/products/113.svg",
+    "rating": {
+      "rate": 4.1,
+      "count": 88
+    }
+  },
+  {
+    "id": 114,
+    "title": "Bead Necklace",
+    "price": 31.0,
+    "description": "Hand-strung wooden beads on an adjustable cord.",
+    "category": "jewelery",
+    "image": "/products/114.svg",
+    "rating": {
+      "rate": 3.9,
+      "count": 64
+    }
+  }
+]

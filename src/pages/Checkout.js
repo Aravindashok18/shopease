@@ -61,8 +61,7 @@ const Checkout = () => {
       <div className="max-w-2xl mx-auto text-center py-12">
         <div className="mb-6 text-6xl">✅</div>
         <h2 className="text-3xl font-bold text-gray-800 mb-4">Order Placed Successfully!</h2>
-        <p className="text-gray-600 text-lg mb-4">Thank you for your purchase. Your order has been confirmed.</p>
-        <p className="text-gray-600 mb-8">You will receive an email confirmation shortly with tracking information.</p>
+        <p className="text-gray-600 text-lg mb-4">This is a demo store, so no payment was taken and nothing will be shipped.</p>
         <button
           onClick={() => navigate('/')}
           className="btn-primary inline-block"
@@ -162,6 +161,9 @@ const Checkout = () => {
           {/* Payment */}
           <div className="bg-white rounded-lg shadow-md p-6">
             <h2 className="text-xl font-bold text-gray-800 mb-4">Payment Information</h2>
+            <p className="mb-4 rounded-lg bg-yellow-50 border border-yellow-200 px-4 py-2 text-sm text-yellow-900">
+              Demo store: no payment is taken and nothing you type is sent anywhere. Please use made-up details.
+            </p>
             <div className="space-y-4">
               <input
                 type="text"
