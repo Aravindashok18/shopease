@@ -46,7 +46,7 @@ const FilterSidebar = () => {
   };
 
   return (
-    <aside className="w-full lg:w-64 bg-white rounded-lg shadow-md p-6 h-fit">
+    <aside className="w-full bg-white rounded-lg shadow-md p-6 h-fit">
       <h2 className="text-xl font-bold mb-6 text-gray-800">Filters</h2>
 
       {/* Search */}
@@ -103,7 +103,8 @@ const FilterSidebar = () => {
             max="1000"
             value={filters.priceRange.max}
             onChange={handlePriceChange}
-            className="flex-1"
+            aria-label="Maximum price"
+            className="flex-1 min-w-0"
           />
           <span className="text-sm text-gray-600">${filters.priceRange.max}</span>
         </div>

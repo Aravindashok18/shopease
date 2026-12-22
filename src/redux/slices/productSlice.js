@@ -51,7 +51,7 @@ const productSlice = createSlice({
     items: [],
     selectedProduct: null,
     categories: [],
-    loading: false,
+    loading: true, // the product list is requested as soon as the app mounts
     error: null,
   },
   extraReducers: (builder) => {
